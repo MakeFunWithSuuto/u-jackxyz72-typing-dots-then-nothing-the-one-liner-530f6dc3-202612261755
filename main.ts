@@ -4,7 +4,7 @@ import { dirname } from "node:path";
 const OUTPUT_PATH = "/output/entry.txt";
 
 const ONE_LINER =
-  "My ex's typing dots vanished after 40 seconds, and I'm still on one foot—I really paused putting on jeans for a draft.";
+  "The typing dots bounced for 30 seconds and vanished. Still my longest conversation since my October dental cleaning.";
 
 function main(): void {
   mkdirSync(dirname(OUTPUT_PATH), { recursive: true });

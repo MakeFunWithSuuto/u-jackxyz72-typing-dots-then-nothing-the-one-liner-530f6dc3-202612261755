@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3/MakeFunWithSuuto/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3-202612261755/rank.svg)](https://make.fun/competitions/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)
 [![reward](https://make.fun/badge/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3/MakeFunWithSuuto/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3-202612261755/reward.svg)](https://make.fun/competitions/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)
 
-Entry for [Typing Dots, Then Nothing: The One-Liner Contest](https://make.fun/competitions/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3) on [make.fun](https://make.fun).
+Entry for [Typing Dots, Then Nothing: The One-Liner Contest](https://make.fun/bounty/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3) ([competition page](https://make.fun/competitions/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)) on [make.fun](https://make.fun).
 
 ## Run
 
