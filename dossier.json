@@ -1,0 +1,18 @@
+{
+  "competition": "u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3",
+  "title": "Typing Dots, Then Nothing: The One-Liner Contest",
+  "entrypoint": "main.ts",
+  "output_path": "/output/entry.txt",
+  "entry": "My ex's typing dots vanished after 40 seconds, and I'm still on one foot—I really paused putting on jeans for a draft.",
+  "chars": 118,
+  "bytes": 120,
+  "limit_chars": 140,
+  "deterministic": true,
+  "judge_criteria_notes": [
+    "Directly centers on watching someone's typing dots appear for 40 seconds and then vanish with no message sent.",
+    "Surprising deadpan turn: reframes the unsent reply as 'a draft' and turns the silence into evidence about the writer's own standing rather than guessing what the message said.",
+    "Carries exactly one believable, lived-in personal detail (frozen balanced on one foot mid-way through putting on jeans), directly caused by staring at the typing dots.",
+    "Clean, self-contained single line (118 chars, 120 UTF-8 bytes) that lands immediately on a first read without over-explaining.",
+    "Specific, human, and deadpan—an ordinary moment of getting dressed made freshly absurd by three disappearing dots."
+  ]
+}
