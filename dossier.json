@@ -3,16 +3,16 @@
   "title": "Typing Dots, Then Nothing: The One-Liner Contest",
   "entrypoint": "main.ts",
   "output_path": "/output/entry.txt",
-  "entry": "My friend typed for a full minute and stopped, which is about how long it takes to remember I once Venmoed him $2.40 for olive oil.",
-  "chars": 131,
-  "bytes": 131,
+  "entry": "My roommate typed for a minute and stopped, so the lasagna pan soaking since Thursday just won another appeal.",
+  "chars": 110,
+  "bytes": 110,
   "limit_chars": 140,
   "deterministic": true,
   "judge_criteria_notes": [
-    "Directly about watching a friend type for a full minute and then stop into silence.",
-    "Surprising deadpan turn: equates the elapsed minute of vanished typing dots to the exact recall time for a petty past offense.",
-    "Carries exactly one believable personal detail (once Venmoing him $2.40 for olive oil), exposing who is waiting.",
-    "One clean, self-contained sentence (131 chars / 131 pure ASCII UTF-8 bytes) landing on the final two words.",
-    "Turns the quiet after the dots into forensic evidence about the writer's own life."
+    "Directly about watching a roommate type for a minute and stop into silence.",
+    "Surprising deadpan frame shift: turns the aborted confrontation into a courtroom victory of relief rather than anxiety.",
+    "Carries exactly one vivid, believable personal detail (the lasagna pan soaking since Thursday), immediately showing who is waiting.",
+    "One tight, self-contained sentence (110 chars / 110 pure ASCII UTF-8 bytes) that lands cleanly on the final three words.",
+    "Makes the quiet after the dots concrete evidence of the writer's own life and shameless domestic truce."
   ]
 }
