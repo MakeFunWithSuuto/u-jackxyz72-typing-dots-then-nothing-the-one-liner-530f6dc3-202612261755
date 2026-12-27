@@ -3,16 +3,16 @@
   "title": "Typing Dots, Then Nothing: The One-Liner Contest",
   "entrypoint": "main.ts",
   "output_path": "/output/entry.txt",
-  "entry": "The typing dots bounced for 30 seconds and vanished. Still my longest conversation since my October dental cleaning.",
-  "chars": 116,
-  "bytes": 116,
+  "entry": "My friend typed for a full minute and stopped, which is about how long it takes to remember I once Venmoed him $2.40 for olive oil.",
+  "chars": 131,
+  "bytes": 131,
   "limit_chars": 140,
   "deterministic": true,
   "judge_criteria_notes": [
-    "Directly about watching the typing dots bounce for 30 seconds and vanish into silence.",
-    "Surprising deadpan frame shift: counts 30 seconds of vanished typing dots as a completed conversation instead of guessing what the unsent message said.",
-    "Carries exactly one believable personal detail (my October dental cleaning), adding multi-month scale and double irony since you cannot talk back during a dental cleaning either.",
-    "One tight, self-contained deadpan line (116 chars / 116 pure ASCII UTF-8 bytes) with a crisp deadpan period pause, landing cleanly on the final words on a first read.",
-    "Turns the quiet after the dots into deadpan evidence about the writer's own life and shows exactly who is waiting."
+    "Directly about watching a friend type for a full minute and then stop into silence.",
+    "Surprising deadpan turn: equates the elapsed minute of vanished typing dots to the exact recall time for a petty past offense.",
+    "Carries exactly one believable personal detail (once Venmoing him $2.40 for olive oil), exposing who is waiting.",
+    "One clean, self-contained sentence (131 chars / 131 pure ASCII UTF-8 bytes) landing on the final two words.",
+    "Turns the quiet after the dots into forensic evidence about the writer's own life."
   ]
 }
