@@ -4,7 +4,7 @@ import { dirname } from "node:path";
 const OUTPUT_PATH = "/output/entry.txt";
 
 const ONE_LINER =
-  "My roommate typed for a minute and stopped, so the lasagna pan soaking since Thursday just won another appeal.";
+  "My dad typed for two minutes after I said I missed him, then stopped, so I'm getting an article about tire pressure at 6 a.m.";
 
 function main(): void {
   mkdirSync(dirname(OUTPUT_PATH), { recursive: true });

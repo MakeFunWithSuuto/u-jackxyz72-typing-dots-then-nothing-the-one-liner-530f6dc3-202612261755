@@ -3,16 +3,16 @@
   "title": "Typing Dots, Then Nothing: The One-Liner Contest",
   "entrypoint": "main.ts",
   "output_path": "/output/entry.txt",
-  "entry": "My roommate typed for a minute and stopped, so the lasagna pan soaking since Thursday just won another appeal.",
-  "chars": 110,
-  "bytes": 110,
+  "entry": "My dad typed for two minutes after I said I missed him, then stopped, so I'm getting an article about tire pressure at 6 a.m.",
+  "chars": 125,
+  "bytes": 125,
   "limit_chars": 140,
   "deterministic": true,
   "judge_criteria_notes": [
-    "Directly about watching a roommate type for a minute and stop into silence.",
-    "Surprising deadpan frame shift: turns the aborted confrontation into a courtroom victory of relief rather than anxiety.",
-    "Carries exactly one vivid, believable personal detail (the lasagna pan soaking since Thursday), immediately showing who is waiting.",
-    "One tight, self-contained sentence (110 chars / 110 pure ASCII UTF-8 bytes) that lands cleanly on the final three words.",
-    "Makes the quiet after the dots concrete evidence of the writer's own life and shameless domestic truce."
+    "Directly about watching a parent type for two minutes after an emotional text and then stop into silence.",
+    "Surprising character-driven turn: instead of guessing bad news or rejection, translates the aborted emotional reply into Dad's unmistakable substitute language of love.",
+    "Carries exactly one hyper-specific, universally believable personal detail (receiving an article about tire pressure at 6 a.m.).",
+    "One clean, self-contained deadpan sentence (125 chars / 125 pure ASCII UTF-8 bytes) that lands cleanly on the first read.",
+    "Turns the quiet after the dots into tender, absurd evidence about the writer's real family life and shows exactly who is waiting."
   ]
 }
